@@ -1,0 +1,16 @@
+CTRL shift P > Create Environment ("Venv")
+pip install requests 
+
+pip install ipykernel
+Shift Enter to run selected code (Top down) in Jupyter Notebook
+
+pip install pandas matplotlib
+
+Project Results
+-----------------------------------------
+-connect to an API
+-work with date and time
+-process data with Pandas
+-create a visualisation of the data
+-handle files and folders
+-save results
