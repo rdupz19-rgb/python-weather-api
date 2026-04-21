@@ -1,4 +1,13 @@
+Extensions
+-----------------------------------------
+Python
+Jupyter
+
+-----------------------------------------
 CTRL shift P > Create Environment ("Venv")
+
+Commands to run in terminal
+--------------------------------------------
 pip install requests 
 
 pip install ipykernel
