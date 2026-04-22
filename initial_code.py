@@ -8,13 +8,13 @@ import os
 
 # Calculate dates
 today = datetime.now()
-week_ago = today - timedelta(days=7)
+week_ago = today - timedelta(days=(7-1))
 
 # Format dates for API
 startdate = week_ago.strftime("%Y-%m-%d")
 enddate = today.strftime("%Y-%m-%d")    
 
-url = f"https://api.open-meteo.com/v1/forecast?latitude=52.52&longitude=13.41&daily=temperature_2m_max,temperature_2m_min&start_date={startdate}&end_date={enddate}"
+url = f"https://api.open-meteo.com/v1/forecast?latitude=-26.201450&longitude=28.045490&daily=temperature_2m_max,temperature_2m_min&start_date={startdate}&end_date={enddate}"
 
 response =requests.get(url)
 data = response.json()
